@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Genzie Privacy Policy</title>
+    <meta name="description" content="How Genzie handles your images, conversations, and provider credentials.">
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <main class="wrap">
+        <h1>Genzie Privacy Policy</h1>
+        <p>Effective December 2, 2026</p>
+
+        <p>Genzie is an iPhone app from Manuel Ribeiro for creating and editing images with an AI provider you choose. Your iPhone connects directly to OpenRouter, another hosted provider, or a compatible server on your local network.</p>
+
+        <h2>What Genzie Sends to Your Provider</h2>
+        <p>To generate or edit an image, Genzie sends your prompt, earlier conversation messages, and relevant images to the configured endpoint. This can include photos you attach and images created earlier in the chat. The app also contacts the provider to check the connection and list available models. When the provider requires an API token, Genzie sends it with requests to authenticate you.</p>
+        <p>OpenRouter can route your inputs to the service that runs your chosen model. Its <a href="https://openrouter.ai/privacy">privacy policy</a> explains that model providers have their own rules for retaining data and using it for training. Check the rules for the provider and model you select. If you connect a server you run yourself, your server settings govern logging and storage, and the server may forward requests to another service if you configure it to do so.</p>
+
+        <h2>What Stays on Your iPhone</h2>
+        <ul>
+            <li>Genzie saves chats and images in its app storage, protected by iOS file protection. It stores provider and model settings on your device.</li>
+            <li>Your API token is stored in the iOS Keychain.</li>
+            <li>Pending image requests and results can be stored temporarily so a generation can finish. Genzie clears those files when the job is completed or removed.</li>
+        </ul>
+
+        <h2>Permissions</h2>
+        <ul>
+            <li><strong>Photos.</strong> Genzie receives the photos you select through the iOS photo picker. It requests permission to add an image when you tap Save to Photos.</li>
+            <li><strong>Local Network.</strong> This permission lets Genzie reach the image provider you configure on your network.</li>
+            <li><strong>Notifications.</strong> If you allow notifications, Genzie can display a local alert when an image is ready.</li>
+        </ul>
+
+        <h2>Deleting Your Data</h2>
+        <ul>
+            <li>Swipe left on a conversation and tap Delete to remove it from Genzie. Genzie keeps conversations until you delete them or remove the app.</li>
+            <li>To remove your saved provider token, clear both Endpoint URL and API token in Genzie Settings, then tap Done. You can also revoke the token through your provider.</li>
+            <li>Manage images you saved to Photos in the Photos app. Contact your provider or manage your server to remove any copies or logs it keeps.</li>
+        </ul>
+
+        <h2>Support and This Website</h2>
+        <p>If you email Genzie support, the developer and email service receive your address and whatever you choose to share. The developer uses this information to respond and keeps it as needed to handle your request and follow-up. Please redact credentials and personal information before sending screenshots or logs.</p>
+        <p>GitHub Pages hosts this website and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a>.</p>
+        <p class="email">For privacy questions or requests about your support data, email <a href="mailto:manuscript.dev@proton.me">manuscript.dev@proton.me</a>.</p>
+
+        <nav class="site-nav" aria-label="Genzie pages">
+            <a href="./index.html">Genzie</a>
+            <a href="./support.html">Support</a>
+        </nav>
+    </main>
+</body>
+</html>

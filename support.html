@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Genzie Support</title>
+    <meta name="description" content="Help with image generation, provider connections, and local models in Genzie.">
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <main class="wrap">
+        <h1>Genzie Support</h1>
+        <p>Get help connecting an image provider, starting a conversation, or saving images from Genzie.</p>
+
+        <h2>Connect a Provider</h2>
+        <ul>
+            <li><strong>OpenRouter.</strong> In provider setup, choose OpenRouter, paste your API token, and tap Connect. Once connected, choose an image model to start a conversation.</li>
+            <li><strong>Another hosted provider.</strong> Choose Other provider and enter the full URL of a compatible image endpoint. Enter an API token if the provider requires one. Use HTTPS for hosted connections.</li>
+            <li><strong>A local model.</strong> Run the model behind a compatible image API on your computer. Connect your iPhone to the same reachable network and enter the computer’s network address and full endpoint URL. Allow Local Network access for Genzie in iOS Settings.</li>
+        </ul>
+        <p>To change your connection later, open Genzie Settings, update the endpoint or token, and tap Connect, then Done.</p>
+
+        <h2>Troubleshooting</h2>
+        <ul>
+            <li><strong>Connection fails.</strong> Check the endpoint URL, token, and provider account limits. For a local server, check its listening address, port, firewall, and Wi-Fi network. Enter the server’s network address so your iPhone can reach it.</li>
+            <li><strong>No image models appear.</strong> Check that your provider exposes a compatible model list and that your account or server offers a model that generates images.</li>
+            <li><strong>References or edits fail.</strong> Choose a model that accepts image input and generates images as output. A text-to-image-only model can create from a prompt.</li>
+            <li><strong>Generation stops after leaving the app.</strong> Keep Genzie open for long requests to a local provider. Requests to hosted providers can run in the background. Keep Genzie in the app switcher until the request finishes.</li>
+            <li><strong>Save to Photos fails.</strong> Open the generated image and tap Save to Photos. If needed, allow Genzie to add photos in iOS Settings.</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p class="email">For help, feedback, or to report abusive or offensive output, email <a href="mailto:manuscript.dev@proton.me?subject=Genzie%20support">manuscript.dev@proton.me</a>.</p>
+        <p>Include your Genzie version, iPhone model, iOS version, provider and model name, and the steps that led to the issue. Redact API tokens, personal information, and private addresses from any screenshots or log excerpts.</p>
+
+        <nav class="site-nav" aria-label="Genzie pages">
+            <a href="./index.html">Genzie</a>
+            <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+    </main>
+</body>
+</html>
